@@ -1,0 +1,75 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Personal Home Page</title>
+    <style>
+        body {
+            background-color: #eaf2ff;
+            font-family: Arial;
+            text-align: center;
+            margin: 0;
+        }
+
+        header {
+            background-color: #243b75;
+            color: white;
+            padding: 30px;
+        }
+
+        section {
+            background: white;
+            margin: 20px;
+            padding: 20px;
+            border-radius: 12px;
+        }
+
+        h2 {
+            color: #243b75;
+        }
+
+        footer {
+            background-color: #243b75;
+            color: white;
+            padding: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Welcome to My Home Page</h1>
+    <h2 style="color:white;">I'm Vyshnavi</h2>
+    <p>B.Tech 1st Year | AI & Data Science</p>
+</header>
+
+<section>
+    <h2>About Me</h2>
+    <p>Hello! I am a B.Tech student at Ramachandra College of Engineering.</p>
+    <p>I am interested in learning new technologies and programming.</p>
+</section>
+
+<section>
+    <h2>My Education</h2>
+    <p>B.Tech - AI & Data Science</p>
+    <p>College: Ramachandra College of Engineering</p>
+</section>
+
+<section>
+    <h2>My Skills</h2>
+    <p>HTML | C Programming | Python | Communication Skills</p>
+</section>
+
+<section>
+    <h2>My Goals</h2>
+    <p>To become a successful Software Engineer.</p>
+</section>
+
+<footer>
+    <p>Thank You for Visiting My Website!</p>
+    <p>© 2026 Vyshnavi</p>
+</footer>
+
+</body>
+</html>
